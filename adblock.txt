@@ -865,3 +865,5 @@ ezgif.com##IFRAME[id="aax_if_aax_ezgif.com_300x600_2"][name="{\"type\":2,\"fid\"
 animalcrossing.fandom.com##DIV[class="top-ads-container"]
 weather.com##ASIDE[class="hidden w-[370px] shrink-0 flex-col gap-4 overflow-y-auto bg-white p-4 transition-[margin-right] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] *:shrink-0 [&_.adContainer]:shrink-0 [&_[data-promo-driver]]:shrink-0 [&>.hide-empty>*]:shrink-0 md:[&:has([data-promo-driver])]:flex md:[&:has(iframe)]:flex md:[&:has(section:not(.adContainer))]:flex mr-0 md:pl-0"]
 weather.com##DIV[class=" fEy1Z2XT  "]
+www.accuweather.com##DIV[id="top"][class="glacier-ad unrendered top config-top content-module"]
+www.accuweather.com##DIV[id="bottom"][class="glacier-ad unrendered bottom config-bottom content-module"]
